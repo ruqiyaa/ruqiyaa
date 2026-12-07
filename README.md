@@ -5,7 +5,6 @@
 
 Self-learning developer, constantly exploring, experimenting, and creating things. Naturally curious, easily inspired by cool tech, and always excited to learn something new.
 
-*I automate the boring stuff and occasionally create new bugs worth automating.*
 
 ### Tech Stack
 
